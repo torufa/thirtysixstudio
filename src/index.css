@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@font-face {
+    font-family: font-pp;
+    src: url(../src/assets/fonts/PPNeueMontreal-Regular.ttf);
+}
+body{
+    background-color: #fffafa; 
+}
+canvas{
+    pointer-events: none
+}
